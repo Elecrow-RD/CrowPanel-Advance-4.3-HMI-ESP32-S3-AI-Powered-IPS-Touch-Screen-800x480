@@ -11,7 +11,8 @@
 
 ### 1, Product picture
 
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/c41d3ff2-aa11-4812-8d05-0c0de964b7fc" />
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/2ab7dc7a-a0c4-432b-9d7c-83b54bfefaed" />
+
 
 
 ### 2, Product version number
@@ -21,8 +22,7 @@
 | 1    | V1.0     | V1.0     | old |
 | 2    | V1.1     | V1.1     | old |
 | 3    | V1.2     | V1.2     | old |
-| 4    | V1.3     | V1.2     | old |
-| 5    | V2.1     | V1.2     | latest |
+| 4    | V1.3     | V1.2     | latest |
 
 ### Version update points:
 ① Version 1.1 updated the control of backlight on the basis of the original, the backlight of version 1.2 is controlled by STC8H1K28 microcontroller, and the backlight is lit in the program by sending the value to this microcontroller address (0x30). The values are 0-245, where 245 switches off the backlight and 0 is the maximum brightness.
@@ -35,8 +35,7 @@ Only the button component has been updated. All other hardware and I/O pins rema
 ## Version 1.3
 Version 1.3 is simply an update to the previous version that modifies the packaging of the touchscreen FPC connector. There are no other differences.
 
-## Version 2.1 
-upgrades the ESP32-WROOM-32-N4 chip module to the ESP32-WROVER-B.
+
 
 ### 3, product information
 
